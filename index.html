@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Stanza website built from scratch with HTML, CSS, and JavaScript."
+    />
+    <title>Stanza</title>
+    <link rel="stylesheet" href="styles.css" />
+    <noscript><style>.preloader { display: none; }</style></noscript>
+  </head>
+  <body>
+    <div class="preloader" data-preloader aria-hidden="true">
+      <div class="preloader-card">
+        <img src="assets/stanza-logo-transparent.png" alt="" />
+        <div class="preloader-line">
+          <span></span>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header" data-header>
+      <div class="site-shell">
+        <div class="nav-bar">
+          <a class="brand" href="index.html" aria-label="Stanza home">
+            <img
+              class="brand-logo"
+              src="assets/stanza-logo-transparent.png"
+              alt="Stanza"
+            />
+          </a>
+
+          <nav class="desktop-nav" aria-label="Primary navigation">
+            <a class="nav-link" href="#articles">
+              <span class="text-mask">
+                <span class="text-track">
+                  <span>Articles</span>
+                  <span>Articles</span>
+                </span>
+              </span>
+            </a>
+            <a class="nav-link" href="#category">
+              <span class="text-mask">
+                <span class="text-track">
+                  <span>Category</span>
+                  <span>Category</span>
+                </span>
+              </span>
+            </a>
+            <a class="nav-link" href="#about">
+              <span class="text-mask">
+                <span class="text-track">
+                  <span>About</span>
+                  <span>About</span>
+                </span>
+              </span>
+            </a>
+
+            <div class="dropdown">
+              <button
+                class="dropdown-toggle"
+                type="button"
+                aria-expanded="false"
+                aria-controls="pages-dropdown"
+              >
+                <span class="text-mask">
+                  <span class="text-track">
+                    <span>Pages</span>
+                    <span>Pages</span>
+                  </span>
+                </span>
+                <svg class="chevron-icon" viewBox="0 0 20 20" aria-hidden="true">
+                  <path d="M5 7.5 10 12.5 15 7.5" />
+                </svg>
+              </button>
+
+              <div class="dropdown-menu" id="pages-dropdown">
+                <div class="dropdown-column">
+                  <p>Categories</p>
+                  <a href="#business">Business</a>
+                  <a href="#technology">Technology</a>
+                  <a href="#automotive">Automotive</a>
+                  <a href="#marketing">Marketing</a>
+                  <a href="#wellness">Wellness</a>
+                  <a href="#culture">Culture</a>
+                </div>
+
+                <div class="dropdown-column">
+                  <p>Utility Pages</p>
+                  <a href="#changelog">Changelog</a>
+                  <a href="#license">License</a>
+                  <a href="#style-guide">Style Guide</a>
+                  <a href="#password">Password</a>
+                  <a href="#error">Error</a>
+                </div>
+              </div>
+            </div>
+          </nav>
+
+          <div class="header-actions">
+            <a class="primary-button" href="#get-started">
+              <span class="button-text-mask">
+                <span class="button-text-track">
+                  <span>Get Started</span>
+                  <span>Get Started</span>
+                </span>
+              </span>
+            </a>
+            <button
+              class="menu-button"
+              type="button"
+              aria-label="Open menu"
+              aria-expanded="false"
+              aria-controls="mobile-menu"
+            >
+              <span></span>
+              <span></span>
+              <span></span>
+            </button>
+          </div>
+        </div>
+
+        <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation">
+          <a href="#articles">Articles</a>
+          <a href="#category">Category</a>
+          <a href="#about">About</a>
+          <details>
+            <summary>Pages</summary>
+            <a href="#business">Business</a>
+            <a href="#technology">Technology</a>
+            <a href="#automotive">Automotive</a>
+            <a href="#marketing">Marketing</a>
+            <a href="#wellness">Wellness</a>
+            <a href="#culture">Culture</a>
+          </details>
+          <a class="mobile-button" href="#get-started">Get Started</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page-content">
+      <section class="home-showcase" id="home">
+        <div class="hero-section">
+          <div class="hero-content">
+          <p class="eyebrow-pill">Hey! Stanza 2.0 Is Here!</p>
+          <h1 class="hero-title">
+            <span>Curated Content</span>
+            for Timeless Design.
+          </h1>
+          <p class="hero-copy">
+            Stanza is a refined and modern blog experience crafted for writers,
+            publishers, and creatives who value aesthetics as much as storytelling.
+          </p>
+          <a class="hero-button" href="#featured-articles" id="get-started">
+            <span class="hero-button-text">
+              <span>Contact Now</span>
+              <span>Contact Now</span>
+            </span>
+            <span class="hero-button-icon" aria-hidden="true">
+              <img src="assets/button-arrow.svg" alt="" />
+              <img src="assets/button-arrow.svg" alt="" />
+            </span>
+          </a>
+          </div>
+
+          <div class="hero-scroll-space" aria-hidden="true"></div>
+        </div>
+
+        <div class="featured-scroll" id="featured-articles" data-featured-scroll>
+          <div class="featured-sticky">
+            <div class="featured-title-block" data-featured-title>
+              <p class="eyebrow-pill">Featured Articles</p>
+              <h2>
+                <span>Curated Content</span>
+                for Timeless Design.
+              </h2>
+            </div>
+
+            <div class="featured-grid">
+              <a
+                href="#creators-mind"
+                class="article-card"
+                data-card
+                data-start-x="115"
+                data-start-y="-405"
+              >
+                <img src="assets/article-1.webp" alt="A refined product image with a blue glass" />
+                <div class="article-info">
+                  <div>
+                    <h3>Creator's Mind Morning Rituals That Inspire.</h3>
+                    <p>Stanza is a refined and modern blog template crafted for writers.</p>
+                  </div>
+                  <span class="article-arrow" aria-hidden="true">
+                    <img src="assets/article-arrow.svg" alt="" />
+                  </span>
+                </div>
+              </a>
+
+              <a
+                href="#marketing-automation"
+                class="article-card"
+                data-card
+                data-start-x="-125"
+                data-start-y="-385"
+              >
+                <img src="assets/article-2.webp" alt="Layered leaves in warm colors" />
+                <div class="article-info">
+                  <div>
+                    <h3>Top 5 Marketing Automation Strategies to Boost.</h3>
+                    <p>From the latest in art and literature to media, music, and modern.</p>
+                  </div>
+                  <span class="article-arrow" aria-hidden="true">
+                    <img src="assets/article-arrow.svg" alt="" />
+                  </span>
+                </div>
+              </a>
+
+              <a
+                href="#design-intention"
+                class="article-card"
+                data-card
+                data-start-x="135"
+                data-start-y="-955"
+              >
+                <img src="assets/article-3.webp" alt="A glass bottle on a bright surface" />
+                <div class="article-info">
+                  <div>
+                    <h3>How Design with Intention in a Noisy World.</h3>
+                    <p>Explore thoughtful perspectives on self-care, mindfulness.</p>
+                  </div>
+                  <span class="article-arrow" aria-hidden="true">
+                    <img src="assets/article-arrow.svg" alt="" />
+                  </span>
+                </div>
+              </a>
+
+              <a
+                href="#poet-elise-monroe"
+                class="article-card"
+                data-card
+                data-start-x="-75"
+                data-start-y="-955"
+              >
+                <img src="assets/article-4.webp" alt="A cocktail against a peach background" />
+                <div class="article-info">
+                  <div>
+                    <h3>A Conversation with Poet Elise Monroe.</h3>
+                    <p>Discover stories that inspire intentional living from daily rituals.</p>
+                  </div>
+                  <span class="article-arrow" aria-hidden="true">
+                    <img src="assets/article-arrow.svg" alt="" />
+                  </span>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="category-section" id="category" aria-labelledby="category-heading">
+        <div class="section-container category-container">
+          <div class="section-heading reveal-item" data-reveal>
+            <p class="eyebrow-pill">Category</p>
+            <h2 id="category-heading">Blog Categories.</h2>
+          </div>
+
+          <div class="category-grid" aria-label="Blog categories">
+            <a class="category-card reveal-item" data-reveal href="#business">
+              <img src="assets/category-business.webp" alt="" />
+              <span class="category-name">
+                <span>Business</span>
+                <span>Business</span>
+              </span>
+            </a>
+            <a class="category-card reveal-item" data-reveal href="#technology">
+              <img src="assets/category-technology.webp" alt="" />
+              <span class="category-name">
+                <span>Technology</span>
+                <span>Technology</span>
+              </span>
+            </a>
+            <a class="category-card reveal-item" data-reveal href="#automotive">
+              <img src="assets/category-automotive.webp" alt="" />
+              <span class="category-name">
+                <span>Automotive</span>
+                <span>Automotive</span>
+              </span>
+            </a>
+            <a class="category-card reveal-item" data-reveal href="#marketing">
+              <img src="assets/category-marketing.webp" alt="" />
+              <span class="category-name">
+                <span>Marketing</span>
+                <span>Marketing</span>
+              </span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="trending-section" id="articles" aria-labelledby="trending-heading">
+        <div class="section-container">
+          <div class="trending-top">
+            <div class="section-heading reveal-item" data-reveal>
+              <p class="eyebrow-pill">Trending Articles</p>
+              <h2 id="trending-heading">Trend Reviews.</h2>
+            </div>
+
+            <a class="section-button reveal-item" data-reveal href="#articles">
+              <span class="section-button-text">
+                <span>View All</span>
+                <span>View All</span>
+              </span>
+              <span class="section-button-icon" aria-hidden="true">
+                <img src="assets/button-arrow.svg" alt="" />
+                <img src="assets/button-arrow.svg" alt="" />
+              </span>
+            </a>
+          </div>
+
+          <div class="trending-grid">
+            <a class="trend-card trend-card-large reveal-item" data-reveal href="#future-minimalist-branding">
+              <span class="trend-image">
+                <img src="assets/trending-hero.webp" alt="Abstract monochrome flower artwork" />
+              </span>
+              <span class="trend-detail">
+                <span class="trend-meta">
+                  <span>Culture</span>
+                  <time datetime="2025-05-08">May 8, 2025</time>
+                </span>
+                <span class="trend-title">The Future of Minimalist Branding in 2025</span>
+              </span>
+            </a>
+
+            <div class="trend-list trend-list-compact">
+              <a class="trend-card trend-card-compact reveal-item" data-reveal href="#landing-pages">
+                <span class="trend-image">
+                  <img src="assets/trending-landing.webp" alt="Sunflowers in a landscape" />
+                </span>
+                <span class="trend-detail">
+                  <span class="trend-meta">
+                    <span>Automotive</span>
+                  </span>
+                  <span class="trend-title">How to Craft Landing Pages That Convert Well</span>
+                  <time datetime="2025-05-08">May 8, 2025</time>
+                </span>
+              </a>
+
+              <a class="trend-card trend-card-compact reveal-item" data-reveal href="#storytelling">
+                <span class="trend-image">
+                  <img src="assets/trending-storytelling.webp" alt="Portrait in warm red light" />
+                </span>
+                <span class="trend-detail">
+                  <span class="trend-meta">
+                    <span>Business</span>
+                  </span>
+                  <span class="trend-title">The Power of Storytelling in Digital Marketing</span>
+                  <time datetime="2025-05-08">May 8, 2025</time>
+                </span>
+              </a>
+
+              <a class="trend-card trend-card-compact reveal-item" data-reveal href="#modern-ux">
+                <span class="trend-image">
+                  <img src="assets/trending-ux.webp" alt="Small floral arrangement on a soft background" />
+                </span>
+                <span class="trend-detail">
+                  <span class="trend-meta">
+                    <span>Creativity</span>
+                  </span>
+                  <span class="trend-title">Mastering UX Design for Modern Web Projects</span>
+                  <time datetime="2025-05-08">May 8, 2025</time>
+                </span>
+              </a>
+            </div>
+
+            <div class="trend-list trend-list-featured">
+              <a class="trend-card trend-card-side reveal-item" data-reveal href="#personal-brand">
+                <span class="trend-image">
+                  <img src="assets/trending-brand.webp" alt="Minimal chair in a sunlit room" />
+                </span>
+                <span class="trend-detail">
+                  <span class="trend-meta">
+                    <span>Wellness</span>
+                    <time datetime="2025-05-08">May 8, 2025</time>
+                  </span>
+                  <span class="trend-title">How to Build a Personal Brand That Lasts</span>
+                  <span class="read-more">Read More</span>
+                </span>
+              </a>
+
+              <a class="trend-card trend-card-side reveal-item" data-reveal href="#creative-portfolios">
+                <span class="trend-image">
+                  <img src="assets/trending-portfolios.webp" alt="Blue perfume bottle against a bright background" />
+                </span>
+                <span class="trend-detail">
+                  <span class="trend-meta">
+                    <span>Wellness</span>
+                    <time datetime="2025-05-08">May 8, 2025</time>
+                  </span>
+                  <span class="trend-title">10 Creative Portfolios That Inspire in 2025</span>
+                  <span class="read-more">Read More</span>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="latest-section" id="latest" aria-labelledby="latest-heading">
+        <div class="section-container">
+          <div class="trending-top">
+            <div class="section-heading reveal-item" data-reveal>
+              <p class="eyebrow-pill">Latest Articles</p>
+              <h2 id="latest-heading">Latest Articles.</h2>
+            </div>
+
+            <a class="section-button reveal-item" data-reveal href="#latest">
+              <span class="section-button-text">
+                <span>View All</span>
+                <span>View All</span>
+              </span>
+              <span class="section-button-icon" aria-hidden="true">
+                <img src="assets/button-arrow.svg" alt="" />
+                <img src="assets/button-arrow.svg" alt="" />
+              </span>
+            </a>
+          </div>
+
+          <div class="latest-layout">
+            <div class="latest-filter-panel reveal-item" data-reveal aria-label="Filter latest articles">
+              <button class="latest-filter is-active" type="button" data-latest-filter="all">
+                <span>All Categories</span>
+              </button>
+              <button class="latest-filter" type="button" data-latest-filter="business">
+                <span class="latest-filter-icon latest-filter-icon-business" aria-hidden="true"></span>
+                <span>Business</span>
+              </button>
+              <button class="latest-filter" type="button" data-latest-filter="technology">
+                <span class="latest-filter-icon latest-filter-icon-technology" aria-hidden="true"></span>
+                <span>Technology</span>
+              </button>
+              <button class="latest-filter" type="button" data-latest-filter="automotive">
+                <span class="latest-filter-icon latest-filter-icon-automotive" aria-hidden="true"></span>
+                <span>Automotive</span>
+              </button>
+              <button class="latest-filter" type="button" data-latest-filter="marketing">
+                <span class="latest-filter-icon latest-filter-icon-marketing" aria-hidden="true"></span>
+                <span>Marketing</span>
+              </button>
+            </div>
+
+            <div class="latest-list" data-latest-list>
+              <article class="latest-card reveal-item" data-reveal data-latest-card data-latest-category="automotive">
+                <a class="latest-image" href="#landing-pages">
+                  <img src="assets/trending-landing.webp" alt="Sunflowers in a landscape" />
+                </a>
+                <div class="latest-card-body">
+                  <div class="trend-meta">
+                    <span>Automotive</span>
+                    <time datetime="2025-05-08">May 8, 2025</time>
+                  </div>
+                  <a class="latest-title" href="#landing-pages">How to Craft Landing Pages That Convert Well</a>
+                  <a class="read-more" href="#landing-pages">Read More</a>
+                </div>
+              </article>
+
+              <article class="latest-card reveal-item" data-reveal data-latest-card data-latest-category="business">
+                <a class="latest-image" href="#storytelling">
+                  <img src="assets/trending-storytelling.webp" alt="Portrait in warm red light" />
+                </a>
+                <div class="latest-card-body">
+                  <div class="trend-meta">
+                    <span>Business</span>
+                    <time datetime="2025-05-08">May 8, 2025</time>
+                  </div>
+                  <a class="latest-title" href="#storytelling">The Power of Storytelling in Digital Marketing</a>
+                  <a class="read-more" href="#storytelling">Read More</a>
+                </div>
+              </article>
+
+              <article class="latest-card reveal-item" data-reveal data-latest-card data-latest-category="technology">
+                <a class="latest-image" href="#future-minimalist-branding">
+                  <img src="assets/trending-hero.webp" alt="Abstract monochrome flower artwork" />
+                </a>
+                <div class="latest-card-body">
+                  <div class="trend-meta">
+                    <span>Culture</span>
+                    <time datetime="2025-05-08">May 8, 2025</time>
+                  </div>
+                  <a class="latest-title" href="#future-minimalist-branding">The Future of Minimalist Branding in 2025</a>
+                  <a class="read-more" href="#future-minimalist-branding">Read More</a>
+                </div>
+              </article>
+
+              <article class="latest-card reveal-item" data-reveal data-latest-card data-latest-category="automotive">
+                <a class="latest-image" href="#poet-elise-monroe">
+                  <img src="assets/latest-conversation.webp" alt="A cocktail against a peach background" />
+                </a>
+                <div class="latest-card-body">
+                  <div class="trend-meta">
+                    <span>Inspiration</span>
+                    <time datetime="2025-05-04">May 4, 2025</time>
+                  </div>
+                  <a class="latest-title" href="#poet-elise-monroe">A Conversation with Poet Elise Monroe.</a>
+                  <a class="read-more" href="#poet-elise-monroe">Read More</a>
+                </div>
+              </article>
+
+              <article class="latest-card reveal-item" data-reveal data-latest-card data-latest-category="marketing">
+                <a class="latest-image" href="#marketing-automation">
+                  <img src="assets/latest-marketing.webp" alt="Layered leaves in warm colors" />
+                </a>
+                <div class="latest-card-body">
+                  <div class="trend-meta">
+                    <span>Marketing</span>
+                    <time datetime="2025-05-04">May 4, 2025</time>
+                  </div>
+                  <a class="latest-title" href="#marketing-automation">Top 5 Marketing Automation Strategies to Boost.</a>
+                  <a class="read-more" href="#marketing-automation">Read More</a>
+                </div>
+              </article>
+
+              <article class="latest-card reveal-item" data-reveal data-latest-card data-latest-category="technology">
+                <a class="latest-image" href="#creators-mind">
+                  <img src="assets/latest-rituals.webp" alt="A refined product image with a blue glass" />
+                </a>
+                <div class="latest-card-body">
+                  <div class="trend-meta">
+                    <span>Technology</span>
+                    <time datetime="2025-05-04">May 4, 2025</time>
+                  </div>
+                  <a class="latest-title" href="#creators-mind">Creator's Mind Morning Rituals That Inspire.</a>
+                  <a class="read-more" href="#creators-mind">Read More</a>
+                </div>
+              </article>
+
+              <article class="latest-card reveal-item" data-reveal data-latest-card data-latest-category="business">
+                <a class="latest-image" href="#modern-ux">
+                  <img src="assets/trending-ux.webp" alt="Small floral arrangement on a soft background" />
+                </a>
+                <div class="latest-card-body">
+                  <div class="trend-meta">
+                    <span>Creativity</span>
+                    <time datetime="2025-05-08">May 8, 2025</time>
+                  </div>
+                  <a class="latest-title" href="#modern-ux">Mastering UX Design for Modern Web Projects</a>
+                  <a class="read-more" href="#modern-ux">Read More</a>
+                </div>
+              </article>
+
+              <article class="latest-card reveal-item" data-reveal data-latest-card data-latest-category="technology">
+                <a class="latest-image" href="#design-intention">
+                  <img src="assets/latest-design.webp" alt="A glass bottle on a bright surface" />
+                </a>
+                <div class="latest-card-body">
+                  <div class="trend-meta">
+                    <span>Creativity</span>
+                    <time datetime="2025-05-04">May 4, 2025</time>
+                  </div>
+                  <a class="latest-title" href="#design-intention">How Design with Intention in a Noisy World.</a>
+                  <a class="read-more" href="#design-intention">Read More</a>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="faq-section" id="faq" aria-labelledby="faq-heading">
+        <div class="section-container faq-container">
+          <div class="faq-content">
+            <div class="section-heading reveal-item" data-reveal>
+              <p class="eyebrow-pill">FAQ</p>
+              <h2 id="faq-heading">
+                <span>Frequently asked</span>
+                questions!
+              </h2>
+            </div>
+
+            <div class="faq-list" data-faq-list>
+              <article class="faq-item reveal-item" data-reveal>
+                <button class="faq-question" type="button" aria-expanded="false">
+                  <span>1. How often do you publish new content?</span>
+                  <span class="faq-icon" aria-hidden="true"></span>
+                </button>
+                <div class="faq-answer">
+                  <p>We publish fresh articles weekly to keep you inspired, informed, and in the know. Subscribe to the newsletter so you never miss a post.</p>
+                </div>
+              </article>
+
+              <article class="faq-item reveal-item" data-reveal>
+                <button class="faq-question" type="button" aria-expanded="false">
+                  <span>2. Can I contribute or write for the blog?</span>
+                  <span class="faq-icon" aria-hidden="true"></span>
+                </button>
+                <div class="faq-answer">
+                  <p>Yes. We welcome thoughtful pitches from writers, designers, and creators with a clear point of view and useful story ideas.</p>
+                </div>
+              </article>
+
+              <article class="faq-item reveal-item" data-reveal>
+                <button class="faq-question" type="button" aria-expanded="false">
+                  <span>3. How can I stay updated on new posts?</span>
+                  <span class="faq-icon" aria-hidden="true"></span>
+                </button>
+                <div class="faq-answer">
+                  <p>Join the newsletter or follow our social channels. We share new writing, featured collections, and community notes there first.</p>
+                </div>
+              </article>
+
+              <article class="faq-item reveal-item" data-reveal>
+                <button class="faq-question" type="button" aria-expanded="false">
+                  <span>4. Do you cover specific topics or niches?</span>
+                  <span class="faq-icon" aria-hidden="true"></span>
+                </button>
+                <div class="faq-answer">
+                  <p>We focus on business, technology, culture, design, marketing, and mindful living, with room for strong creative essays.</p>
+                </div>
+              </article>
+
+              <article class="faq-item reveal-item" data-reveal>
+                <button class="faq-question" type="button" aria-expanded="false">
+                  <span>5. Can I share your content on social media?</span>
+                  <span class="faq-icon" aria-hidden="true"></span>
+                </button>
+                <div class="faq-answer">
+                  <p>Absolutely. Please link back to the original article and credit Stanza when quoting or reposting excerpts.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <aside class="newsletter-card reveal-item" data-reveal>
+            <p class="eyebrow-pill">Newsletter</p>
+            <h2>
+              <span>Start publishing</span>
+              your beautiful stories from today.
+            </h2>
+            <form class="newsletter-form">
+              <label class="sr-only" for="newsletter-email">Email address</label>
+              <input id="newsletter-email" type="email" placeholder="Enter Your Email..." required />
+              <button type="submit">Subscribe Now</button>
+            </form>
+          </aside>
+        </div>
+      </section>
+
+      <section class="instagram-section" id="instagram" aria-labelledby="instagram-heading">
+        <div class="section-container instagram-container">
+          <div class="instagram-gallery reveal-item" data-reveal data-instagram-gallery>
+            <div class="instagram-column instagram-column-single">
+              <a class="instagram-tile drift-up" href="https://www.instagram.com/" target="_blank" rel="noreferrer">
+                <img src="assets/latest-marketing.webp" alt="Editorial product scene" />
+                <span class="instagram-hover" aria-hidden="true">
+                  <img src="assets/instagram-icon.svg" alt="" />
+                </span>
+              </a>
+            </div>
+            <div class="instagram-column">
+              <a class="instagram-tile" href="https://www.instagram.com/" target="_blank" rel="noreferrer">
+                <img src="assets/category-business.webp" alt="Minimal workspace scene" />
+                <span class="instagram-hover" aria-hidden="true">
+                  <img src="assets/instagram-icon.svg" alt="" />
+                </span>
+              </a>
+              <a class="instagram-tile" href="https://www.instagram.com/" target="_blank" rel="noreferrer">
+                <img src="assets/category-technology.webp" alt="Fashion editorial portrait" />
+                <span class="instagram-hover" aria-hidden="true">
+                  <img src="assets/instagram-icon.svg" alt="" />
+                </span>
+              </a>
+            </div>
+            <div class="instagram-column instagram-column-single">
+              <a class="instagram-tile" href="https://www.instagram.com/" target="_blank" rel="noreferrer">
+                <img src="assets/trending-portfolios.webp" alt="Blue perfume bottle" />
+                <span class="instagram-hover" aria-hidden="true">
+                  <img src="assets/instagram-icon.svg" alt="" />
+                </span>
+              </a>
+            </div>
+            <div class="instagram-column">
+              <a class="instagram-tile drift-down" href="https://www.instagram.com/" target="_blank" rel="noreferrer">
+                <img src="assets/trending-storytelling.webp" alt="Portrait in sunglasses" />
+                <span class="instagram-hover" aria-hidden="true">
+                  <img src="assets/instagram-icon.svg" alt="" />
+                </span>
+              </a>
+              <a class="instagram-tile" href="https://www.instagram.com/" target="_blank" rel="noreferrer">
+                <img src="assets/latest-design.webp" alt="Glass skincare bottle" />
+                <span class="instagram-hover" aria-hidden="true">
+                  <img src="assets/instagram-icon.svg" alt="" />
+                </span>
+              </a>
+            </div>
+            <div class="instagram-column instagram-column-single">
+              <a class="instagram-tile instagram-tile-accent" href="https://www.instagram.com/" target="_blank" rel="noreferrer" aria-label="Open Instagram">
+                <img src="assets/category-marketing.webp" alt="" />
+                <span class="instagram-hover" aria-hidden="true">
+                  <img src="assets/instagram-icon.svg" alt="" />
+                </span>
+              </a>
+            </div>
+            <div class="instagram-column">
+              <a class="instagram-tile drift-up" href="https://www.instagram.com/" target="_blank" rel="noreferrer">
+                <img src="assets/trending-hero.webp" alt="Abstract flower artwork" />
+                <span class="instagram-hover" aria-hidden="true">
+                  <img src="assets/instagram-icon.svg" alt="" />
+                </span>
+              </a>
+              <a class="instagram-tile" href="https://www.instagram.com/" target="_blank" rel="noreferrer">
+                <img src="assets/trending-brand.webp" alt="Minimal chair editorial scene" />
+                <span class="instagram-hover" aria-hidden="true">
+                  <img src="assets/instagram-icon.svg" alt="" />
+                </span>
+              </a>
+            </div>
+          </div>
+
+          <div class="instagram-bottom reveal-item" data-reveal>
+            <p class="eyebrow-pill">Instagram Gallery</p>
+            <h2 id="instagram-heading">
+              <span>Join the Stanza</span>
+              Community.
+            </h2>
+            <a class="section-button" href="#get-started">
+              <span class="section-button-text">
+                <span>Get Started Now</span>
+                <span>Get Started Now</span>
+              </span>
+              <span class="section-button-icon" aria-hidden="true">
+                <img src="assets/button-arrow.svg" alt="" />
+                <img src="assets/button-arrow.svg" alt="" />
+              </span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <div class="content-anchor" id="about"></div>
+    </main>
+
+    <footer class="site-footer" aria-labelledby="footer-heading">
+      <div class="section-container footer-container">
+        <div class="footer-top">
+          <div class="footer-brand-block reveal-item" data-reveal>
+            <a class="footer-logo" href="index.html" aria-label="Stanza home">
+              <img src="assets/stanza-logo-transparent.png" alt="Stanza" />
+            </a>
+            <h2 id="footer-heading">Subscribe for our newsletter</h2>
+            <form class="footer-form">
+              <label class="sr-only" for="footer-email">Email address</label>
+              <input id="footer-email" type="email" placeholder="Enter Your Email..." required />
+              <button type="submit">Subscribe Now</button>
+            </form>
+          </div>
+
+          <nav class="footer-links" aria-label="Footer navigation">
+            <div class="footer-column reveal-item" data-reveal>
+              <h3>Categories</h3>
+              <a href="#business" data-text="Business"><span>Business</span></a>
+              <a href="#technology" data-text="Technology"><span>Technology</span></a>
+              <a href="#automotive" data-text="Automotive"><span>Automotive</span></a>
+              <a href="#marketing" data-text="Marketing"><span>Marketing</span></a>
+              <a href="#wellness" data-text="Wellness"><span>Wellness</span></a>
+              <a href="#culture" data-text="Culture"><span>Culture</span></a>
+            </div>
+
+            <div class="footer-column reveal-item" data-reveal>
+              <h3>Navigation</h3>
+              <a href="#home" data-text="Home"><span>Home</span></a>
+              <a href="#about" data-text="About us"><span>About us</span></a>
+              <a href="#category" data-text="Categories"><span>Categories</span></a>
+              <a href="#get-started" data-text="Contact"><span>Contact</span></a>
+              <a href="#articles" data-text="Articles"><span>Articles</span></a>
+              <a href="#latest" data-text="Article Details"><span>Article Details</span></a>
+            </div>
+
+            <div class="footer-column reveal-item" data-reveal>
+              <h3>Utilities</h3>
+              <a href="#error" data-text="Error Page"><span>Error Page</span></a>
+              <a href="#protected" data-text="Protected"><span>Protected</span></a>
+              <a href="#style-guide" data-text="Style Guide"><span>Style Guide</span></a>
+              <a href="#license" data-text="License"><span>License</span></a>
+              <a href="#changelog" data-text="Changelog"><span>Changelog</span></a>
+            </div>
+          </nav>
+        </div>
+
+        <div class="footer-bottom reveal-item" data-reveal>
+          <p>&copy;Copyright - Stanza 2026, All rights reserved.</p>
+
+          <div class="footer-social" aria-label="Social links">
+            <a href="https://www.facebook.com/" target="_blank" rel="noreferrer" aria-label="Facebook">
+              <img src="assets/footer-facebook.svg" alt="" />
+            </a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noreferrer" aria-label="Instagram">
+              <img src="assets/footer-instagram.svg" alt="" />
+            </a>
+            <a href="https://www.x.com/" target="_blank" rel="noreferrer" aria-label="X">
+              <img src="assets/footer-x.svg" alt="" />
+            </a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+              <img src="assets/footer-linkedin.svg" alt="" />
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

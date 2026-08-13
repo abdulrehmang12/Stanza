@@ -1,0 +1,14 @@
+﻿.env
+.env.*
+*.env
+.env.local
+.env.production
+.env.test
+node_modules/
+.DS_Store
+.envrc
+.secret
+*.key
+*.pem
+.vscode/
+.idea/
